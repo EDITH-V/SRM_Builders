@@ -511,8 +511,8 @@ ol, ul { list-style: none; padding: 0; }
 .footer__mark { margin-top: clamp(3rem, 2rem + 5vw, 7rem); overflow: hidden; }
 .footer__word {
   display: block; width: max-content;
-  font: 300 var(--fs, 16vw)/0.9 var(--serif); font-optical-sizing: auto; letter-spacing: -0.04em; white-space: nowrap;
-  margin: 0 0 -0.16em -0.04em; /* sit flush left, crop the base of the letters at the page edge */
+  font: 300 var(--fs, 16vw)/0.9 var(--sans); font-optical-sizing: auto; letter-spacing: -0.045em; white-space: nowrap;
+  margin: 0 0 -0.14em -0.035em; /* sit flush left, crop the base of the letters at the page edge */
   background: linear-gradient(180deg, rgba(244, 241, 236, 0.42) 0%, rgba(244, 241, 236, 0.18) 50%, rgba(244, 241, 236, 0) 88%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
   transform: translate3d(0, var(--rise, 40%), 0); opacity: var(--fade, 0);
