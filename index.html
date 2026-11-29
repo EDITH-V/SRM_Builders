@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SRM Builders · Homes and buildings across Trichy</title>
+  <meta name="description" content="SRM Builders, Tiruchirappalli. Independent houses, villas, apartments and commercial buildings, from plan approval to handover. Delivering excellence.">
+  <meta name="theme-color" content="#1E1B22">
+  <meta property="og:title" content="SRM Builders · Delivering Excellence">
+  <meta property="og:description" content="Homes, villas and buildings, made to last across Trichy.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=2200&q=80">
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <script type="module" src="assets/js/main.js?v=3"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ─────────────── Loader: wordmark + hairline, then curtain + FLIP into the nav ─────────────── -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__curtain"></div>
+    <div class="loader__mark">
+      <img class="loader__logo loader__logo--ink" src="assets/img/logo-ink.png" alt="" width="1080" height="555">
+      <img class="loader__logo loader__logo--paper" src="assets/img/logo-paper.png" alt="" width="1080" height="555">
+    </div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <!-- ─────────────── Navigation (translucent material, theme follows the section underneath) ─────────────── -->
+  <header class="nav" id="nav" data-theme="dark">
+    <a class="nav__brand" href="#top" aria-label="SRM Builders, back to top">
+      <img class="nav__logo nav__logo--paper" src="assets/img/logo-paper.png" alt="" width="1080" height="555">
+      <img class="nav__logo nav__logo--ink" src="assets/img/logo-ink.png" alt="" width="1080" height="555">
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#areas">Where we build</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav__call" href="tel:+917373834345"><span class="nav__dot" aria-hidden="true"></span>073738 34345</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="sheet">
+      <span class="nav__menu-label">Menu</span>
+    </button>
+  </header>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <nav class="sheet__links" aria-label="Mobile">
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#areas">Where we build</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="sheet__call" href="tel:+917373834345">Call 073738 34345</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ─────────────── Hero: blueprint lines draw, then the photograph arrives ─────────────── -->
+    <section class="hero" id="top" data-nav="dark">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=2200&q=80"
+          srcset="https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=900&q=78 900w,
+                  https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=1500&q=80 1500w,
+                  https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=2200&q=80 2200w"
+          sizes="100vw" alt="A contemporary two-storey house at dusk, its rooms lit warm behind glass" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <canvas class="hero__lines" aria-hidden="true"></canvas>
+
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="hero__meta"><span>Tiruchirappalli</span><span>Residential · Commercial</span><span>Plan to handover</span></p>
+          <h1 class="hero__title" data-split>Homes, villas and buildings, made to last across Trichy.</h1>
+        </div>
+
+        <form class="ask" id="ask" autocomplete="off">
+          <label class="ask__label" for="ask-input">Tell us what you'd like to build</label>
+          <div class="ask__field">
+            <input id="ask-input" name="q" type="text" placeholder="Tell us what you'd like to build" enterkeyhint="send">
+            <button class="ask__go" type="submit" aria-label="Send on WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="ask__chips">
+            <button type="button" data-fill="A G+1 independent house on my plot">G+1 house</button>
+            <button type="button" data-fill="A duplex villa">Duplex villa</button>
+            <button type="button" data-fill="A commercial building">Commercial block</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ─────────────── Process: a house is built, stage by stage, as you scroll ─────────────── -->
+    <section class="build" id="process" data-nav="light" style="--chapters: 8">
+      <div class="build__stage">
+        <canvas class="build__canvas" aria-hidden="true"></canvas>
+
+        <ol class="chapters">
+          <li class="chapter chapter--opening is-active">
+            <p class="chapter__fig label label--muted">Fig. 00 · The empty plot · Axonometric</p>
+            <div class="chapter__text">
+              <p class="label">Our process</p>
+              <h2 class="chapter__title">How a home gets built</h2>
+              <p class="chapter__summary">Every SRM project moves through the same six stages, with one team accountable from the first survey peg to the keys.</p>
+              <p class="chapter__cue label label--muted"><span aria-hidden="true"></span>Scroll to build the house</p>
+            </div>
+          </li>
+          <li class="chapter">
+            <p class="chapter__fig label label--muted">Fig. 01 · Survey and setting out</p>
+            <div class="chapter__text">
+              <span class="chapter__num" aria-hidden="true">01</span>
+              <h2 class="chapter__title">Plans &amp; approvals</h2>
+              <p class="chapter__summary">Site survey, soil test, floor plans and elevations drawn to your plot and your budget, with approvals handled for you.</p>
+              <p class="label label--muted">Survey · Soil test · Drawings · Approvals</p>
+            </div>
+          </li>
+          <li class="chapter">
+            <p class="chapter__fig label label--muted">Fig. 02 · Footings and plinth</p>
+            <div class="chapter__text">
+              <span class="chapter__num" aria-hidden="true">02</span>
+              <h2 class="chapter__title">Foundation</h2>
+              <p class="chapter__summary">Footings sized to the soil report, reinforced and cured properly, because everything above depends on what you never see.</p>
+              <p class="label label--muted">Excavation · Footings · Plinth beam</p>
+            </div>
+          </li>
+          <li class="chapter">
+            <p class="chapter__fig label label--muted">Fig. 03 · RCC frame, ground and first floor</p>
+            <div class="chapter__text">
+              <span class="chapter__num" aria-hidden="true">03</span>
+              <h2 class="chapter__title">Structure</h2>
+              <p class="chapter__summary">Reinforced concrete columns, beams and slabs, poured floor by floor and checked before every pour.</p>
+              <p class="label label--muted">Columns · Beams · Slabs · Curing</p>
+            </div>
+          </li>
+          <li class="chapter">
+            <p class="chapter__fig label label--muted">Fig. 04 · Brickwork and openings</p>
+            <div class="chapter__text">
+              <span class="chapter__num" aria-hidden="true">04</span>
+              <h2 class="chapter__title">Masonry &amp; elevation</h2>
+              <p class="chapter__summary">Brickwork, lintels, sunshades and the elevation that gives the house its face from the street.</p>
+              <p class="label label--muted">Brickwork · Plastering · Elevation</p>
+            </div>
+          </li>
+          <li class="chapter">
+            <p class="chapter__fig label label--muted">Fig. 05 · Plaster, joinery and screens</p>
+            <div class="chapter__text">
+              <span class="chapter__num" aria-hidden="true">05</span>
+              <h2 class="chapter__title">Interiors &amp; finishes</h2>
+              <p class="chapter__summary">Flooring, joinery, electrical, plumbing and paint, chosen with you and finished with care.</p>
+              <p class="label label--muted">Flooring · Joinery · Electrical · Plumbing</p>
+            </div>
+          </li>
+          <li class="chapter">
+            <p class="chapter__fig label label--muted">Fig. 06 · Compound, gate and garden</p>
+            <div class="chapter__text">
+              <span class="chapter__num" aria-hidden="true">06</span>
+              <h2 class="chapter__title">Handover</h2>
+              <p class="chapter__summary">Compound wall, gate, landscaping and a final walkthrough together. Then the keys are yours.</p>
+              <p class="label label--muted">Snag list · Cleaning · Keys</p>
+            </div>
+          </li>
+          <li class="chapter chapter--final">
+            <p class="chapter__fig label label--muted">The finished house</p>
+            <div class="chapter__text">
+              <h2 class="chapter__title">Every plan ends in a home.</h2>
+              <p class="chapter__summary">Visit a finished house, or a site in progress, anywhere in Trichy. We'll walk you through both.</p>
+              <a class="link" href="#work">See the work</a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="build__prints" aria-hidden="true">
+          <figure class="print" data-for="1"><img src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&w=640&h=800&q=78" alt="" loading="lazy"></figure>
+          <figure class="print" data-for="2"><img src="https://images.unsplash.com/photo-1768677903496-becc4be07258?auto=format&fit=crop&w=640&h=800&q=78" alt="" loading="lazy"></figure>
+          <figure class="print" data-for="3"><img src="https://images.unsplash.com/photo-1621511075938-f03482369feb?auto=format&fit=crop&w=640&h=800&q=78" alt="" loading="lazy"></figure>
+          <figure class="print" data-for="4"><img src="https://images.unsplash.com/photo-1639953803381-e9c3f3a38253?auto=format&fit=crop&w=640&h=800&q=78" alt="" loading="lazy"></figure>
+          <figure class="print" data-for="5"><img src="https://images.unsplash.com/photo-1758801305205-3974771d2a0c?auto=format&fit=crop&w=640&h=800&q=78" alt="" loading="lazy"></figure>
+          <figure class="print" data-for="6"><img src="https://images.unsplash.com/photo-1757524492552-d47a66a2b63e?auto=format&fit=crop&w=640&h=800&q=78" alt="" loading="lazy"></figure>
+        </div>
+
+        <nav class="build__progress" aria-label="Process stages">
+          <button type="button"><i></i><span>The plot</span></button>
+          <button type="button"><i></i><span>01 Plans</span></button>
+          <button type="button"><i></i><span>02 Foundation</span></button>
+          <button type="button"><i></i><span>03 Structure</span></button>
+          <button type="button"><i></i><span>04 Masonry</span></button>
+          <button type="button"><i></i><span>05 Finishes</span></button>
+          <button type="button"><i></i><span>06 Handover</span></button>
+          <button type="button"><i></i><span>The home</span></button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ─────────────── Statement: words fill in as you read ─────────────── -->
+    <section class="statement" data-nav="light">
+      <p class="label label--muted" data-reveal>The work</p>
+      <p class="statement__text" data-words>One team, from the first survey peg to the last coat of paint.
+        <span class="statement__photo"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=520&h=320&q=75" alt="" loading="lazy"></span>
+        Independent houses, villas,
+        <span class="statement__photo"><img src="https://images.unsplash.com/photo-1617228069096-4638a7ffc906?auto=format&fit=crop&w=520&h=320&q=75" alt="" loading="lazy"></span>
+        apartments and commercial buildings,
+        <span class="statement__photo"><img src="https://images.unsplash.com/photo-1764996915324-91919cee14d3?auto=format&fit=crop&w=520&h=320&q=75" alt="" loading="lazy"></span>
+        built across Trichy to be handed down.</p>
+      <a class="link" href="#work" data-reveal>Walk through the work</a>
+    </section>
+
+    <!-- ─────────────── Walk: a wireframe walkthrough that resolves into photographs ─────────────── -->
+    <section class="walk" id="work" data-nav="dark" style="--projects: 5">
+      <div class="walk__screen">
+        <div class="walk__photos" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=2000&q=78" alt="" loading="lazy" decoding="async">
+          <img src="https://images.unsplash.com/photo-1768144092684-c1a5dd6c7aad?auto=format&fit=crop&w=2000&q=78" alt="" loading="lazy" decoding="async">
+          <img src="https://images.unsplash.com/photo-1786053538161-501fbdd89629?auto=format&fit=crop&w=2000&q=78" alt="" loading="lazy" decoding="async">
+          <img src="https://images.unsplash.com/photo-1733426107854-ee00a25d72a7?auto=format&fit=crop&w=2000&q=78" alt="" loading="lazy" decoding="async">
+          <img src="https://images.unsplash.com/photo-1779976955613-b74623824d1c?auto=format&fit=crop&w=2000&q=78" alt="" loading="lazy" decoding="async">
+        </div>
+        <canvas class="walk__canvas" aria-hidden="true"></canvas>
+
+        <div class="walk__intro">
+          <p class="label">Featured work</p>
+          <h2 class="walk__title">From bare plot to finished home.</h2>
+          <p class="walk__cue label label--muted">Scroll to walk through</p>
+        </div>
+
+        <ol class="walk__spots">
+          <li class="walk__spot" style="--x: 58%; --y: 46%">
+            <span class="walk__dot" aria-hidden="true"></span><span class="walk__leader" aria-hidden="true"></span>
+            <a class="walk__card" href="#contact">
+              <span class="label">Fig. 01 · Residence</span>
+              <span class="walk__name">Contemporary villa with pool court</span>
+              <span class="walk__facts">G+1 · Turnkey · Landscape</span>
+              <span class="walk__go">Plan one like it</span>
+            </a>
+          </li>
+          <li class="walk__spot" style="--x: 40%; --y: 54%">
+            <span class="walk__dot" aria-hidden="true"></span><span class="walk__leader" aria-hidden="true"></span>
+            <a class="walk__card" href="#contact">
+              <span class="label">Fig. 02 · Interiors</span>
+              <span class="walk__name">Double-height living room</span>
+              <span class="walk__facts">False ceiling · Flooring · Lighting</span>
+              <span class="walk__go">Plan one like it</span>
+            </a>
+          </li>
+          <li class="walk__spot" style="--x: 52%; --y: 60%">
+            <span class="walk__dot" aria-hidden="true"></span><span class="walk__leader" aria-hidden="true"></span>
+            <a class="walk__card" href="#contact">
+              <span class="label">Fig. 03 · Kitchen</span>
+              <span class="walk__name">Island kitchen, granite and oak</span>
+              <span class="walk__facts">Modular joinery · Services</span>
+              <span class="walk__go">Plan one like it</span>
+            </a>
+          </li>
+          <li class="walk__spot" style="--x: 44%; --y: 58%">
+            <span class="walk__dot" aria-hidden="true"></span><span class="walk__leader" aria-hidden="true"></span>
+            <a class="walk__card" href="#contact">
+              <span class="label">Fig. 04 · Bathroom</span>
+              <span class="walk__name">Master bath with garden window</span>
+              <span class="walk__facts">Waterproofing · Tiling · Fixtures</span>
+              <span class="walk__go">Plan one like it</span>
+            </a>
+          </li>
+          <li class="walk__spot" style="--x: 55%; --y: 42%">
+            <span class="walk__dot" aria-hidden="true"></span><span class="walk__leader" aria-hidden="true"></span>
+            <a class="walk__card" href="#contact">
+              <span class="label">Fig. 05 · Multi-family</span>
+              <span class="walk__name">Apartment blocks with deep balconies</span>
+              <span class="walk__facts">G+4 · RCC frame · Common areas</span>
+              <span class="walk__go">Plan one like it</span>
+            </a>
+          </li>
+        </ol>
+
+        <p class="walk__count label"><span class="walk__index">01</span> / 05</p>
+      </div>
+    </section>
+
+    <!-- ─────────────── Where we build ─────────────── -->
+    <section class="areas" id="areas" data-nav="light">
+      <div class="areas__grid">
+        <figure class="areas__media">
+          <div class="areas__frame">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1757924461488-ef9ad0670978?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1758448755952-42b404bc6f39?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1758448756362-e323282ccbcc?auto=format&fit=crop&w=1100&h=880&q=78" alt="" loading="lazy">
+          </div>
+          <figcaption class="areas__caption"><span class="areas__caption-name">Woraiyur</span>, Tiruchirappalli</figcaption>
+        </figure>
+
+        <div class="areas__side">
+          <p class="label label--muted" data-reveal>Where we build</p>
+          <ul class="areas__list">
+            <li><button type="button">Woraiyur</button></li>
+            <li><button type="button">Vayalur Road</button></li>
+            <li><button type="button">Srirangam</button></li>
+            <li><button type="button">Thillai Nagar</button></li>
+            <li><button type="button">K.K. Nagar</button></li>
+            <li><button type="button">Somarasampettai</button></li>
+            <li><button type="button">Tiruverumbur</button></li>
+            <li><button type="button">Cantonment</button></li>
+          </ul>
+          <p class="areas__note" data-reveal>Our office is on Vayalur Main Road, Rettaivaikal. If your plot is in or around Tiruchirappalli, we'll come and walk it with you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────── Recent work: a physical, draggable rail ─────────────── -->
+    <section class="recent" data-nav="light">
+      <header class="recent__head">
+        <h2 class="recent__title" data-reveal>Recent work</h2>
+        <div class="recent__tools">
+          <span class="label label--muted recent__hint">Drag to explore</span>
+          <button class="round" type="button" data-rail="prev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <button class="round" type="button" data-rail="next" aria-label="Next">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="rail" tabindex="0" aria-roledescription="carousel" aria-label="Recent work">
+        <ul class="rail__track">
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1706808849780-7a04fbac83ef?auto=format&fit=crop&w=900&h=1100&q=78" alt="Villa with a pool and lounge deck" loading="lazy" draggable="false"></div><figcaption><b>01</b> Villa · Exterior</figcaption></figure></li>
+          <li class="card card--wide"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1400&h=1000&q=78" alt="Living room with a marble wall and white sofas" loading="lazy" draggable="false"></div><figcaption><b>02</b> Residence · Living</figcaption></figure></li>
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&h=1100&q=78" alt="White kitchen with a marble island" loading="lazy" draggable="false"></div><figcaption><b>03</b> Residence · Kitchen</figcaption></figure></li>
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1751885276951-54fa35ebe971?auto=format&fit=crop&w=900&h=1100&q=78" alt="White staircase in a bright double-height hall" loading="lazy" draggable="false"></div><figcaption><b>04</b> Residence · Staircase</figcaption></figure></li>
+          <li class="card card--wide"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&h=1000&q=78" alt="Bathroom with a walk-in shower and vanity" loading="lazy" draggable="false"></div><figcaption><b>05</b> Residence · Bathroom</figcaption></figure></li>
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&h=1100&q=78" alt="House exterior with a lit doorway at dusk" loading="lazy" draggable="false"></div><figcaption><b>06</b> House · Elevation</figcaption></figure></li>
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1772112334845-86016056137b?auto=format&fit=crop&w=900&h=1100&q=78" alt="Living room with warm ambient light" loading="lazy" draggable="false"></div><figcaption><b>07</b> Villa · Lounge</figcaption></figure></li>
+          <li class="card card--wide"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1781344334947-60c704bafd51?auto=format&fit=crop&w=1400&h=1000&q=78" alt="Bathroom with double sinks and a freestanding tub" loading="lazy" draggable="false"></div><figcaption><b>08</b> Villa · Master bath</figcaption></figure></li>
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1704461539031-e7c2145e5fc4?auto=format&fit=crop&w=900&h=1100&q=78" alt="Bare concrete room and stair before finishing" loading="lazy" draggable="false"></div><figcaption><b>09</b> Site · Before finishes</figcaption></figure></li>
+          <li class="card"><figure><div class="card__img"><img src="https://images.unsplash.com/photo-1546414701-81cc6963c67f?auto=format&fit=crop&w=900&h=1100&q=78" alt="Grey concrete building against the sky" loading="lazy" draggable="false"></div><figcaption><b>10</b> Commercial · Façade</figcaption></figure></li>
+        </ul>
+      </div>
+
+      <div class="recent__foot">
+        <div class="recent__bar"><span></span></div>
+        <p class="label label--muted"><span class="recent__index">01</span> / 10</p>
+      </div>
+    </section>
+
+    <!-- ─────────────── Contact ─────────────── -->
+    <section class="contact" id="contact" data-nav="dark">
+      <div class="contact__top">
+        <p class="label">Start with a plot</p>
+        <p class="label label--muted contact__clock">Trichy <time class="clock">--:--</time></p>
+      </div>
+      <h2 class="contact__title" data-split>Tell us about your plot. We'll take it from there.</h2>
+
+      <div class="contact__grid">
+        <form class="enquiry" id="enquiry" novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <p class="field__msg" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="10-digit mobile">
+            <p class="field__msg" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-where">Plot location</label>
+            <input id="f-where" name="where" type="text" placeholder="e.g. Srirangam, 2400 sq ft">
+          </div>
+          <div class="field">
+            <label for="f-what">What would you like to build?</label>
+            <input id="f-what" name="what" type="text" placeholder="e.g. G+1 house, 3 bedrooms">
+          </div>
+          <button class="btn" type="submit"><span>Send on WhatsApp</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <p class="enquiry__note">Opens WhatsApp with your details filled in. Nothing is sent until you press send.</p>
+        </form>
+
+        <dl class="details">
+          <div><dt class="label label--muted">Call</dt><dd><a href="tel:+917373834345">073738 34345</a></dd></div>
+          <div><dt class="label label--muted">WhatsApp</dt><dd><a href="https://wa.me/917373834345" target="_blank" rel="noopener">Message us</a></dd></div>
+          <div><dt class="label label--muted">Email</dt><dd><a href="mailto:srmbuilderstrichy@gmail.com">srmbuilderstrichy@gmail.com</a></dd></div>
+          <div><dt class="label label--muted">Visit</dt><dd>Rettaivaikal, Vayalur Main Road,<br>Tiruchirappalli, Tamil Nadu</dd></div>
+          <div><dt class="label label--muted">Follow</dt><dd><a href="https://www.facebook.com/p/SRM-Builders-Trichy-100057440439864/" target="_blank" rel="noopener">Facebook</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-nav="dark">
+    <div class="footer__row">
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#process">Process</a><a href="#work">Work</a><a href="#areas">Where we build</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="footer__top" href="#top">Back to the top</a>
+    </div>
+    <div class="footer__row footer__legal">
+      <p>© 2026 SRM Builders, Tiruchirappalli</p>
+      <p>Photography: Unsplash (illustrative)</p>
+    </div>
+    <div class="footer__mark" aria-hidden="true">
+      <span class="footer__word">SRM Builders</span>
+    </div>
+  </footer>
+</body>
+</html>

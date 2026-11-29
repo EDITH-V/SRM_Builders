@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edith-v.github.io/SRM_Builders/sitemap.xml
